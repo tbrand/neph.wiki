@@ -1,0 +1,35 @@
+You can define dependencies between jobs.
+
+Edit your `neph.yml` like this
+```yaml
+main:
+  command:
+    echo "This is a main job!"
+  depends_on:
+    sub_job
+
+sub_job:
+  command:
+    echo "This is a sub job!"
+```
+Here, `main` job depends on `sub_job`. So `sub_job` is triggered before executing `main` job.
+
+You can execute multiple/nested dependencies.
+```yaml
+main:
+  depends_on:
+    - sub_job0
+    - sub_job1
+
+sub_job:
+  depends_on:
+    sub_sub_job
+
+sub_job1:
+  command:
+    echo "World!"
+
+sub_sub_job:
+  command:
+    echo "Hello"
+```
