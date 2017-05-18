@@ -1,8 +1,8 @@
 You can set working directory by `dir`.
 
-Let us assume a project structure
+Let us assume a simple project structure
 ```
--/ <- Root
+-/
 -/src
 -/src/main.c
 ```
