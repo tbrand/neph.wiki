@@ -12,9 +12,9 @@ sub_job:
   command:
     echo "This is a sub job!"
 ```
-Here, `main` job depends on `sub_job`. So `sub_job` is triggered before executing `main` job.
+Here, `main` job depends on `sub_job`. So `sub_job` is triggered before the `main` job's execution.
 
-You can execute multiple/nested dependencies.
+You can define multiple/nested dependencies.
 ```yaml
 main:
   depends_on:
