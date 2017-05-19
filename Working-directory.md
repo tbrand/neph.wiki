@@ -17,4 +17,4 @@ main:
   dir:
     src
 ```
-The result of pwd is `path_to_the_project/src`, you can confirm the result at `.neph/main/log/log.out` by `neph`.
+The result of pwd is `path_to_the_project/src`, you can confirm the result at `.neph/main/log/log.out`.
