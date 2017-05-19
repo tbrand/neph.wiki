@@ -8,3 +8,4 @@ main:
   src:
     src/run.c
 ```
+If the src/run.c hasn't been updated, `gcc` will be skipped.
