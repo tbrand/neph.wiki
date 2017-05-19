@@ -1,4 +1,4 @@
-# Can we import other configuration file?
+# Can we import other configuration files?
 
 Use `import` feature. Let me assume you already have a `awesome.yml` like this.
 ```yaml
