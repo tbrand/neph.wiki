@@ -1,5 +1,5 @@
 # I want to skip the job if there is no update.
-You can specify sources of the job. If the sources haven't been updated, the job will not be triggered. The feature is inspired by `make` command.
+You can specify source files of the job. If the sources haven't been updated, the job will not be triggered. The feature is inspired by `make` command.
 
 Here is an example.
 ```yaml
