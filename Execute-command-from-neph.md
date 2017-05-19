@@ -1,3 +1,4 @@
+# How do we start `neph`?
 Put a `neph.yml` onto root of your project.
 
 Define `main` job that is executed by default.
