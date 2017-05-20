@@ -18,3 +18,5 @@ main:
     src
 ```
 The result of pwd is `path_to_the_project/src`, you can confirm the result at `.neph/main/log/log.out`.
+
+[-> Specify sources](https://github.com/tbrand/neph/wiki/Specify-sources)
