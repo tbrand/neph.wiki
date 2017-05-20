@@ -34,3 +34,4 @@ sub_sub_job:
   command:
     echo "Hello"
 ```
+[-> Working directory](https://github.com/tbrand/neph/wiki/Working-directory)
