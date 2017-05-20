@@ -15,4 +15,4 @@ ruby_job:
   command:
     ruby -e 'puts 1 + 5'
 ```
-Here the result of `ruby_job` is '6'. The result is set to `$RESULT` and the result of `main` job is "This result is 6".
+The result of `ruby_job` is '6'. The result is set to `$RESULT` and the result of `main` job is "This result is 6".
