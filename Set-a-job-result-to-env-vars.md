@@ -1,3 +1,4 @@
+# Can we use the result of the job?
 You can set a job result to environment variables that can be used in the next job.
 
 See this example.
