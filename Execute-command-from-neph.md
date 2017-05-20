@@ -16,3 +16,5 @@ main:
     echo "This is a first line!"
     echo "This is a second line!"
 ```
+
+[-> Define dependencies between jobs](https://github.com/tbrand/neph/wiki/Define-dependencies-between-jobs)
