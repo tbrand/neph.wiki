@@ -1,4 +1,4 @@
-# What option can we use in neph?
+# What options can we use in neph?
 
 Here is a result of `neph --help`.
 ```
