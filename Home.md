@@ -1,9 +1,7 @@
 Welcome to the neph wiki!
 
 ## Installation
-```bash
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/tbrand/neph/master/tools/install.rb)"
-```
+Neph is written in Crystal. You can build it by `shards build`.
 
 ## Features
 Here is a full features.
