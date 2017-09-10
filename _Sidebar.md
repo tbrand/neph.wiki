@@ -7,3 +7,4 @@
 7. [Import other configurations](https://github.com/tbrand/neph/wiki/Import-other-configurations)
 8. [Command line options](https://github.com/tbrand/neph/wiki/Command-line-options)
 9. [Log locations](https://github.com/tbrand/neph/wiki/Log-locations)
+10. [Log modes](https://github.com/tbrand/neph/wiki/Log-modes)
