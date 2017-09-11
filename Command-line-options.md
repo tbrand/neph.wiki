@@ -5,7 +5,7 @@ Here is a result of `neph --help`.
 Basic usage: neph [options]
     -j JOB, --job=JOB                Specify a job name to be executed (Default is  main)
     -y CONFIG, --yml=CONFIG          Specify a location of neph.yml (Default is neph.yml)
-    -q, --quiet                      Quiet mode, print out nothing
+    -m MODE, --mode=MODE             Log modes [NORMAL/CI/QUIET] (Default is NORMAL)
     -v, --version                    Show the version
     -h, --help                       Show this help
 Action: neph [action]
