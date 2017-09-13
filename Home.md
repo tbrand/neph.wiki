@@ -4,13 +4,13 @@ Welcome to the **neph** wiki!
 
 ## Installation
 If you are using Mac, you can install by brew
-```
+```bash
 $ brew tap tbrand/homebrew-neph
 $ brew install neph
 ```
 
 If you have `crystal` in your environment, you can build by `shards build`.
-```
+```bash
 $ git clone https://github.com/tbrand/neph
 $ cd neph
 $ shards build # Now executable binary is located at bin/neph
