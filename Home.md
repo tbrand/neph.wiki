@@ -1,4 +1,6 @@
-Welcome to the neph wiki!
+<img src="https://cloud.githubusercontent.com/assets/3483230/25774528/7bb488c4-32cb-11e7-9937-5ce61caea177.png" width="180" />
+
+Welcome to the **neph** wiki!
 
 ## Installation
 If you are using Mac, you can install by brew
