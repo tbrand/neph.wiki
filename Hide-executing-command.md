@@ -1,7 +1,7 @@
 # Can I hide executing commands?
 
 Especially under CI, you would like to hide your executing commands since some of them include some secret parameters. From version 0.1.14, you can hide them by **hide** option.
-```
+```yaml
 hide_command:
   command: |
     sleep 1
