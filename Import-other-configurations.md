@@ -8,7 +8,7 @@ awesome_job:
 ```
 
 And import it into your neph.yml.
-```
+```yaml
 import:
   - awesome_job
 
