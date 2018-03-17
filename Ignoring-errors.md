@@ -1,5 +1,5 @@
-# How can I ignore the error of the job?
-You can proceed the execution of the series of the jobs even if some jobs in it fails.
+# How can I ignore the error of the jobs?
+You can proceed the execution of the series of the jobs even if some jobs in it fail.
 
 Here is an example.
 ```yaml
