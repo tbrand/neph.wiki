@@ -3,8 +3,8 @@
 Use `import` feature. Let me assume you already have a `awesome.yml` like this.
 ```yaml
 awesome_job:
-  command:
-    echo "This is a really awesome!!"
+  commands:
+    - echo "This is a really awesome!!"
 ```
 
 And import it into your neph.yml.
@@ -13,8 +13,8 @@ import:
   - awesome_job
 
 main:
-  command:
-    echo "Executed awesome job..."
+  commands:
+    - echo "Executed awesome job..."
   depends_on:
     awesome_job
 ```
