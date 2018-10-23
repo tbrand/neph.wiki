@@ -4,14 +4,14 @@ You can proceed the execution of the series of the jobs even if some jobs in it 
 Here is an example.
 ```yaml
 main:
-  command:
-    echo "come here!"
+  commands:
+    - echo "come here!"
   depends_on:
     omg_job
 
 omg_job:
-  command:
-    omg
+  commands:
+    - omg
   ignore_error:
     true
 ```
