@@ -11,9 +11,9 @@ Let us assume a simple project structure
 Edit your `neph.yml` like this
 ```yaml
 main:
-  command: |
-    echo "Where am I?"
-    pwd
+  commands:
+    - echo "Where am I?"
+    - pwd
   dir:
     src
 ```
