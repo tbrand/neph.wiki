@@ -4,8 +4,8 @@ You can specify source files of the job. If the sources haven't been updated, th
 Here is an example.
 ```yaml
 main:
-  command:
-    gcc -o bin/run src/run.c
+  commands:
+    - gcc -o bin/run src/run.c
   src:
     src/run.c
 ```
