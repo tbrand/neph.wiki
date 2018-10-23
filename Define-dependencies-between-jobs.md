@@ -4,14 +4,14 @@ You can define dependencies between jobs.
 Edit your `neph.yml` like this
 ```yaml
 main:
-  command:
-    echo "This is a main job!"
+  commands:
+    - echo "This is a main job!"
   depends_on:
     sub_job
 
 sub_job:
-  command:
-    echo "This is a sub job!"
+  commands:
+    - echo "This is a sub job!"
 ```
 Here, `main` job depends on `sub_job`. So `sub_job` is triggered before the `main` job's execution.
 
